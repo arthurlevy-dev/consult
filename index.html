@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art Levy — M&amp;A &amp; Strategic Partnerships</title>
+  <meta name="description" content="Art Levy advises founders and executives on mergers, acquisitions, and strategic partnerships that close." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand">Art&nbsp;Levy</a>
+      <nav class="nav__links">
+        <a href="#expertise">Expertise</a>
+        <a href="#proof">Testimonials</a>
+        <a href="#consult">Book a consult</a>
+      </nav>
+      <a href="#consult" class="btn btn--sm nav__cta">Book a consult</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="eyebrow">M&amp;A &amp; Strategic Partnerships</span>
+          <h1>Deals that <span class="accent">actually close.</span></h1>
+          <p class="lede">
+            I help founders, operators, and investors navigate mergers,
+            acquisitions, and partnerships — from first conversation to
+            signed term sheet. Sharp diligence, clean structuring, and
+            relationships that outlast the transaction.
+          </p>
+          <div class="hero__actions">
+            <a href="#consult" class="btn">Book a paid consult</a>
+            <a href="#expertise" class="btn btn--ghost">See how I work</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>$1B+</strong><span>Transaction value advised</span></li>
+            <li><strong>40+</strong><span>Deals &amp; partnerships</span></li>
+            <li><strong>15yrs</strong><span>Across the table</span></li>
+          </ul>
+        </div>
+        <div class="hero__portrait">
+          <img src="assets/art-headshot.jpg" alt="Art Levy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="expertise" class="section">
+      <div class="container">
+        <span class="eyebrow">What I do</span>
+        <h2 class="section__title">Two things, done exceptionally well.</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card__num">01</div>
+            <h3>Mergers &amp; Acquisitions</h3>
+            <p>
+              Buy-side and sell-side advisory that keeps momentum without
+              cutting corners. Valuation, diligence coordination, deal
+              structuring, and negotiation — with a bias toward getting to
+              close.
+            </p>
+            <ul class="ticks">
+              <li>Target identification &amp; outreach</li>
+              <li>Valuation &amp; deal modeling</li>
+              <li>Diligence &amp; risk assessment</li>
+              <li>Negotiation &amp; term-sheet strategy</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__num">02</div>
+            <h3>Strategic Partnerships</h3>
+            <p>
+              Partnerships that create real leverage — not press releases.
+              I structure and negotiate alliances, JVs, and channel deals
+              that move revenue and defensibility.
+            </p>
+            <ul class="ticks">
+              <li>Partnership strategy &amp; sourcing</li>
+              <li>Commercial &amp; JV structuring</li>
+              <li>Executive &amp; board alignment</li>
+              <li>Long-term relationship management</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (placeholder) -->
+    <section id="proof" class="section section--muted">
+      <div class="container">
+        <span class="eyebrow">In their words</span>
+        <h2 class="section__title">What people say.</h2>
+        <p class="section__note">
+          Placeholder testimonials — swap in real quotes and names when ready.
+        </p>
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote>“Placeholder testimonial — a concise, specific line about how Art unblocked a stalled deal and got it to the finish line.”</blockquote>
+            <figcaption><span class="quote__name">First Last</span><span class="quote__role">CEO, Placeholder Co.</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Placeholder testimonial — a partner or client describing Art's judgment, negotiation instincts, and follow-through.”</blockquote>
+            <figcaption><span class="quote__name">First Last</span><span class="quote__role">Managing Partner, Placeholder Capital</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Placeholder testimonial — a founder highlighting the strategic partnership Art structured and the outcome it drove.”</blockquote>
+            <figcaption><span class="quote__name">First Last</span><span class="quote__role">Founder, Placeholder Labs</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / CONSULT -->
+    <section id="consult" class="section consult">
+      <div class="container consult__inner">
+        <div class="consult__copy">
+          <span class="eyebrow">Work with me</span>
+          <h2 class="section__title">Book a paid consult.</h2>
+          <p>
+            A focused working session on your deal or partnership. Come with
+            the specifics — I'll come with a plan. Payment is handled securely
+            by Stripe; you'll be redirected to Stripe's checkout to complete
+            booking.
+          </p>
+          <ul class="ticks">
+            <li>60-minute strategy session</li>
+            <li>Deal or partnership review</li>
+            <li>Clear, actionable next steps</li>
+          </ul>
+        </div>
+        <div class="consult__card">
+          <div class="price"><span class="price__amt">$500</span><span class="price__unit">/ session</span></div>
+          <a id="pay-cta" class="btn btn--full" href="#" data-stripe-link="REPLACE_WITH_STRIPE_PAYMENT_LINK" rel="noopener">
+            Book &amp; pay securely
+          </a>
+          <p class="secure-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="lock"><path d="M12 1a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-1V6a5 5 0 0 0-5-5zm3 8H9V6a3 3 0 0 1 6 0v3z"/></svg>
+            Secured by Stripe. Your card details are never handled by this site.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Art Levy</span>
+      <span class="footer__disc">M&amp;A &amp; Strategic Partnerships Advisory</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
